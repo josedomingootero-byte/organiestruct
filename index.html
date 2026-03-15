@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Organización - Módulo eXeLearning</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .accordion-content {
+            transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+        }
+        .accordion-content.active {
+            opacity: 1;
+        }
+        .accordion-icon {
+            transition: transform 0.3s ease;
+        }
+        .accordion-header.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+        .card-hover {
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+    <div class="max-w-4xl w-full bg-white rounded-xl shadow-2xl overflow-hidden">
+        <!-- Header -->
+        <div class="relative h-48 bg-blue-900 overflow-hidden">
+            <img src="https://image.qwenlm.ai/public_source/39612b75-8736-49e7-8dc8-38abd42703fd/1e35e701f-5989-4f49-baf7-e7c605187729.png" alt="Estructura Organizacional" class="w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 flex flex-col justify-center items-center text-white p-6 text-center">
+                <h1 class="text-3xl md:text-4xl font-bold mb-2">LA ORGANIZACIÓN</h1>
+                <p class="text-blue-200 text-sm md:text-base">Estructura, principios, tipología y departamentalización</p>
+            </div>
+        </div>
+
+        <!-- Accordion Container -->
+        <div class="p-6 md:p-8 space-y-4">
+
+            <!-- Section 1: Concepto e Importancia -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button class="accordion-header w-full flex justify-between items-center p-5 bg-gray-50 hover:bg-gray-100 transition-colors text-left focus:outline-none" onclick="toggleAccordion(this)">
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-blue-100 p-3 rounded-full text-blue-600">
+                            <i class="fas fa-cogs text-xl"></i>
+                        </div>
+                        <span class="text-lg font-semibold text-gray-800">1. Concepto e Importancia</span>
+                    </div>
+                    <i class="fas fa-chevron-down accordion-icon text-gray-400"></i>
+                </button>
+                <div class="accordion-content bg-white">
+                    <div class="p-6 text-gray-700 leading-relaxed border-t border-gray-100">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">¿Qué es la Organización?</h3>
+                        <p class="mb-4">
+                            La organización es la segunda etapa del proceso administrativo. Consiste en el diseño y determinación de las estructuras, procesos, funciones y responsabilidades, así como el establecimiento de métodos y aplicación de técnicas tendientes a la simplificación del trabajo.
+                        </p>
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">Importancia</h3>
+                        <ul class="list-disc list-inside space-y-2 ml-4">
+                            <li>Es de carácter continuo; jamás se puede decir que ha terminado, pues la empresa y sus recursos están sujetos a cambios constantes.</li>
+                            <li>Proporciona los métodos para que se puedan llevar a cabo las decisiones.</li>
+                            <li>Reduce los costos y aumenta la productividad al evitar la duplicidad de esfuerzos.</li>
+                            <li>Establece la estructura necesaria para la implementación de planes.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: Principios de Organización -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button class="accordion-header w-full flex justify-between items-center p-5 bg-gray-50 hover:bg-gray-100 transition-colors text-left focus:outline-none" onclick="toggleAccordion(this)">
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-green-100 p-3 rounded-full text-green-600">
+                            <i class="fas fa-list-ol text-xl"></i>
+                        </div>
+                        <span class="text-lg font-semibold text-gray-800">2. Principios de Organización</span>
+                    </div>
+                    <i class="fas fa-chevron-down accordion-icon text-gray-400"></i>
+                </button>
+                <div class="accordion-content bg-white">
+                    <div class="p-6 border-t border-gray-100">
+                        <p class="mb-6 text-gray-600 italic">Los principios son normas generales que permiten el funcionamiento eficaz de la organización.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                            <!-- Card 1 -->
+                            <div class="card-hover bg-white border border-gray-200 p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-blue-700 mb-2">Del Objetivo</h4>
+                                <p class="text-sm text-gray-600">Todas las actividades establecidas en la organización deben relacionarse con los objetivos y propósitos de la empresa.</p>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="card-hover bg-white border border-gray-200 p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-blue-700 mb-2">Especialización</h4>
+                                <p class="text-sm text-gray-600">El trabajo se realiza mejor cuando se divide en actividades altamente especializadas.</p>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="card-hover bg-white border border-gray-200 p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-blue-700 mb-2">Jerarquía</h4>
+                                <p class="text-sm text-gray-600">Deben establecerse centros de autoridad de los que emane la comunicación necesaria para lograr los planes.</p>
+                            </div>
+                            <!-- Card 4 -->
+                            <div class="card-hover bg-white border border-gray-200 p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-blue-700 mb-2">Paridad de Autoridad y Responsabilidad</h4>
+                                <p class="text-sm text-gray-600">A cada grado de responsabilidad conferido, debe corresponder el grado de autoridad necesario.</p>
+                            </div>
+                            <!-- Card 5 -->
+                            <div class="card-hover bg-white border border-gray-200 p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-blue-700 mb-2">Unidad de Mando</h4>
+                                <p class="text-sm text-gray-600">Un subordinado debe reportar a un solo jefe para evitar conflictos y duplicidad de órdenes.</p>
+                            </div>
+                            <!-- Card 6 -->
+                            <div class="card-hover bg-white border border-gray-200 p-4 rounded-lg shadow-sm">
+                                <h4 class="font-bold text-blue-700 mb-2">Tramo de Control</h4>
+                                <p class="text-sm text-gray-600">Hay un límite en el número de subordinados que un gerente puede supervisar eficazmente.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3: Tipología y Departamentalización -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+                <button class="accordion-header w-full flex justify-between items-center p-5 bg-gray-50 hover:bg-gray-100 transition-colors text-left focus:outline-none" onclick="toggleAccordion(this)">
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-purple-100 p-3 rounded-full text-purple-600">
+                            <i class="fas fa-sitemap text-xl"></i>
+                        </div>
+                        <span class="text-lg font-semibold text-gray-800">3. Tipología y Departamentalización</span>
+                    </div>
+                    <i class="fas fa-chevron-down accordion-icon text-gray-400"></i>
+                </button>
+                <div class="accordion-content bg-white">
+                    <div class="p-6 border-t border-gray-100">
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-800 mb-3 border-b pb-2">Tipología Organizacional</h3>
+                                <ul class="space-y-3">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                        <div>
+                                            <strong class="text-gray-700">Lineal o Militar:</strong>
+                                            <p class="text-sm text-gray-600">La autoridad se concentra en una sola persona. Las decisiones fluyen de arriba hacia abajo.</p>
+                                        </div>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                        <div>
+                                            <strong class="text-gray-700">Funcional (Taylor):</strong>
+                                            <p class="text-sm text-gray-600">Se basa en la especialización. Un trabajador puede recibir órdenes de varios jefes especializados.</p>
+                                        </div>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                                        <div>
+                                            <strong class="text-gray-700">Lineo-Funcional:</strong>
+                                            <p class="text-sm text-gray-600">Combina la autoridad lineal con la especialización funcional. Es la más común.</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-800 mb-3 border-b pb-2">Departamentalización</h3>
+                                <p class="text-sm text-gray-600 mb-3">Es el agrupamiento de actividades de acuerdo con un patrón determinado.</p>
+                                <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                                    <ul class="space-y-2 text-sm text-gray-700">
+                                        <li class="flex justify-between items-center border-b border-gray-200 pb-1">
+                                            <span>Por Funciones</span>
+                                            <span class="text-gray-400 text-xs">Más común</span>
+                                        </li>
+                                        <li class="flex justify-between items-center border-b border-gray-200 pb-1">
+                                            <span>Por Productos</span>
+                                            <span class="text-gray-400 text-xs">Grandes empresas</span>
+                                        </li>
+                                        <li class="flex justify-between items-center border-b border-gray-200 pb-1">
+                                            <span>Geográfica</span>
+                                            <span class="text-gray-400 text-xs">Territorios</span>
+                                        </li>
+                                        <li class="flex justify-between items-center">
+                                            <span>Por Procesos</span>
+                                            <span class="text-gray-400 text-xs">Etapas de producción</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="bg-gray-50 px-6 py-4 border-t border-gray-200 text-center text-xs text-gray-500">
+            Módulo eXeLearning - Planeación Táctica y Operacional
+        </div>
+    </div>
+
+    <script>
+        function toggleAccordion(element) {
+            const content = element.nextElementSibling;
+            const isActive = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+            // Close all other accordions (optional - remove this block if you want multiple open)
+            document.querySelectorAll('.accordion-content').forEach(c => {
+                c.style.maxHeight = null;
+                c.classList.remove('active');
+            });
+            document.querySelectorAll('.accordion-header').forEach(h => {
+                h.classList.remove('active');
+            });
+
+            if (!isActive) {
+                element.classList.add('active');
+                content.classList.add('active');
+                content.style.maxHeight = content.scrollHeight + "px";
+            }
+        }
+    </script>
+</body>
+</html>
+
